@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 101,
+    "commandId": "CMD001",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "A newly installed router is not forwarding traffic for users.",
+    "objective": "Before investigating routing, confirm that every active interface has an IPv4 address assigned and is operational.",
+    "explanation": "This command provides the quickest summary of interface addressing and line/protocol state.",
+    "answerCommand": "show ip interface brief"
+  },
+  {
+    "id": 102,
+    "commandId": "CMD001",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "Several interfaces recently received addresses from a DHCP server.",
+    "objective": "Identify which interfaces successfully obtained an IPv4 address.",
+    "explanation": "This command lists every interface together with its current IPv4 address.",
+    "answerCommand": "show ip interface brief"
+  },
+  {
+    "id": 103,
+    "commandId": "CMD001",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A branch office lost connectivity after maintenance.",
+    "objective": "Check whether the WAN-facing interface is administratively disabled or whether its line protocol has failed.",
+    "explanation": "The Status and Protocol columns distinguish administrative shutdown from other operational failures.",
+    "answerCommand": "show ip interface brief"
+  },
+  {
+    "id": 104,
+    "commandId": "CMD001",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "Documentation states that 10.20.30.1 should be configured on one of the router interfaces.",
+    "objective": "Identify which interface currently owns that address.",
+    "explanation": "The concise interface summary maps each interface to its assigned IPv4 address.",
+    "answerCommand": "show ip interface brief"
+  },
+  {
+    "id": 105,
+    "commandId": "CMD001",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "A new router has just been configured.",
+    "objective": "Perform a quick health check of all Layer 3 interfaces before testing end-to-end connectivity.",
+    "explanation": "This is the fastest command for reviewing interface addressing and basic operational state together.",
+    "answerCommand": "show ip interface brief"
+  },
+  {
+    "id": 106,
+    "commandId": "CMD002",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Users report intermittent connectivity across an Ethernet link.",
+    "objective": "Look for error counters and other evidence of a physical-layer or duplex problem.",
+    "explanation": "Detailed interface output includes CRC errors, collisions, drops, speed, duplex, and traffic counters.",
+    "answerCommand": "show interfaces"
+  },
+  {
+    "id": 107,
+    "commandId": "CMD002",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "A recently installed switch port appears to be operating much slower than expected.",
+    "objective": "Check the negotiated speed and duplex settings.",
+    "explanation": "Detailed interface information includes current speed and duplex operation.",
+    "answerCommand": "show interfaces"
+  },
+  {
+    "id": 108,
+    "commandId": "CMD002",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A service provider asks whether jumbo frames are supported on a WAN-facing interface.",
+    "objective": "Find the interface's current maximum transmission unit.",
+    "explanation": "The detailed operational output includes the MTU value.",
+    "answerCommand": "show interfaces"
+  },
+  {
+    "id": 109,
+    "commandId": "CMD002",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Voice traffic occasionally experiences poor quality.",
+    "objective": "Check whether packets are being discarded or error counters are increasing on the relevant link.",
+    "explanation": "Detailed counters reveal input errors, output errors, drops, and traffic totals.",
+    "answerCommand": "show interfaces"
+  },
+  {
+    "id": 110,
+    "commandId": "CMD002",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "A technician suspects an Ethernet cable was connected to the wrong port.",
+    "objective": "Determine which candidate interface is actively receiving traffic.",
+    "explanation": "Packet and byte counters help identify the interface currently carrying traffic.",
+    "answerCommand": "show interfaces"
+  },
+  {
+    "id": 111,
+    "commandId": "CMD003",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "Another engineer believes an interface description was configured earlier today.",
+    "objective": "Confirm that the setting currently exists on the device.",
+    "explanation": "The active configuration contains the commands presently in effect.",
+    "answerCommand": "show running-config"
+  },
+  {
+    "id": 112,
+    "commandId": "CMD003",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "You suspect secure remote management has already been configured.",
+    "objective": "Check whether the required configuration statements are present.",
+    "explanation": "The active configuration reveals the device's current management settings.",
+    "answerCommand": "show running-config"
+  },
+  {
+    "id": 113,
+    "commandId": "CMD003",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "A static path should have been configured during the previous maintenance window.",
+    "objective": "Confirm that the intended configuration is currently active.",
+    "explanation": "This command displays all configuration commands currently applied in RAM.",
+    "answerCommand": "show running-config"
+  },
+  {
+    "id": 114,
+    "commandId": "CMD003",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "You need to review the commands applied under GigabitEthernet0/1.",
+    "objective": "Inspect the device's active settings for that interface.",
+    "explanation": "Interface-specific settings are included in the active configuration.",
+    "answerCommand": "show running-config"
+  },
+  {
+    "id": 115,
+    "commandId": "CMD003",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "You are documenting the router before making additional changes.",
+    "objective": "Capture the current active settings so they can be compared with the post-change state.",
+    "explanation": "This command provides the complete active configuration.",
+    "answerCommand": "show running-config"
+  },
+  {
+    "id": 116,
+    "commandId": "CMD004",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Hosts on the same Ethernet network cannot consistently communicate.",
+    "objective": "Inspect the IPv4-to-hardware-address mappings currently known by the router.",
+    "explanation": "The ARP table maps local IPv4 addresses to Ethernet MAC addresses.",
+    "answerCommand": "show arp"
+  },
+  {
+    "id": 117,
+    "commandId": "CMD004",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A duplicate IPv4 address has been reported.",
+    "objective": "Determine which hardware addresses are currently associated with the affected addresses.",
+    "explanation": "Current ARP entries help reveal conflicting mappings.",
+    "answerCommand": "show arp"
+  },
+  {
+    "id": 118,
+    "commandId": "CMD004",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "Connectivity to a recently installed server has become unreliable.",
+    "objective": "Confirm that the router has resolved the server's Ethernet address.",
+    "explanation": "A resolved entry should appear in the ARP table.",
+    "answerCommand": "show arp"
+  },
+  {
+    "id": 119,
+    "commandId": "CMD004",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "A technician believes an incorrect MAC address has been learned.",
+    "objective": "Inspect the router's current Layer 3-to-Layer 2 mappings.",
+    "explanation": "The ARP cache contains the learned IPv4-to-MAC associations.",
+    "answerCommand": "show arp"
+  },
+  {
+    "id": 120,
+    "commandId": "CMD004",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A workstation reaches its default gateway but communication with another local device is unreliable.",
+    "objective": "Check whether the router has learned the destination device's Ethernet address.",
+    "explanation": "ARP resolution is required for local Ethernet delivery.",
+    "answerCommand": "show arp"
+  },
+  {
+    "id": 121,
+    "commandId": "CMD005",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Users at a branch office cannot reach a network located at headquarters.",
+    "objective": "Check whether the local router knows a forwarding path for the destination prefix.",
+    "explanation": "The IPv4 routing table shows whether a matching destination prefix is installed and how it will be reached.",
+    "answerCommand": "show ip route"
+  },
+  {
+    "id": 122,
+    "commandId": "CMD005",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "A default path should have been installed on a newly configured edge router.",
+    "objective": "Confirm that traffic for unknown destinations has a next-hop entry.",
+    "explanation": "The routing table identifies whether a gateway of last resort and default entry are present.",
+    "answerCommand": "show ip route"
+  },
+  {
+    "id": 123,
+    "commandId": "CMD005",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "An OSPF adjacency is established, but a remote subnet is still unreachable.",
+    "objective": "Determine whether the expected prefix was actually installed for forwarding.",
+    "explanation": "An established neighbor relationship does not guarantee that a specific route is present; the routing table verifies installation.",
+    "answerCommand": "show ip route"
+  },
+  {
+    "id": 124,
+    "commandId": "CMD005",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Application",
+    "scenario": "Two paths exist to 172.16.40.0/24, and you need to know which one the router selected.",
+    "objective": "Inspect the active next hop, outgoing interface, and source of the selected path.",
+    "explanation": "The routing table reports the installed path and the protocol that supplied it.",
+    "answerCommand": "show ip route 172.16.40.0 255.255.255.0"
+  },
+  {
+    "id": 125,
+    "commandId": "CMD005",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Traffic is leaving through an unexpected WAN link.",
+    "objective": "Examine the forwarding decision for the affected destination network.",
+    "explanation": "A destination-specific routing-table lookup reveals the selected next hop and exit interface.",
+    "answerCommand": "show ip route 10.50.0.0 255.255.0.0"
+  },
+  {
+    "id": 126,
+    "commandId": "CMD006",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "A workstation cannot open an application hosted at 10.10.20.25.",
+    "objective": "First determine whether basic IP communication succeeds between the router and that host.",
+    "explanation": "An ICMP echo test quickly confirms whether packets can reach the destination and return.",
+    "answerCommand": "ping 10.10.20.25"
+  },
+  {
+    "id": 127,
+    "commandId": "CMD006",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Users cannot access resources beyond their default gateway.",
+    "objective": "Test whether the branch router can communicate with the next-hop address 192.0.2.1.",
+    "explanation": "Testing the immediate next hop helps separate a local WAN problem from a more distant failure.",
+    "answerCommand": "ping 192.0.2.1"
+  },
+  {
+    "id": 128,
+    "commandId": "CMD006",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "A new loopback interface was configured on a neighboring router with address 10.255.1.1.",
+    "objective": "Confirm that it is reachable before testing higher-layer services.",
+    "explanation": "An echo test verifies basic Layer 3 reachability to the new address.",
+    "answerCommand": "ping 10.255.1.1"
+  },
+  {
+    "id": 129,
+    "commandId": "CMD006",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Name resolution appears to be failing, but users may also have an underlying network problem.",
+    "objective": "Test communication directly to the server's known address, 203.0.113.10, without relying on DNS.",
+    "explanation": "Using the numeric destination isolates basic IP reachability from name-resolution problems.",
+    "answerCommand": "ping 203.0.113.10"
+  },
+  {
+    "id": 130,
+    "commandId": "CMD006",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Application",
+    "scenario": "A remote router only accepts traffic sourced from the branch LAN interface during testing.",
+    "objective": "Run an extended reachability test toward 10.30.30.1 using 10.10.10.1 as the source address.",
+    "explanation": "An extended ping allows the source address to be specified so the return path can be validated.",
+    "answerCommand": "ping"
+  },
+  {
+    "id": 131,
+    "commandId": "CMD007",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Packets can reach a remote site, but application response is slow and the suspected problem may be somewhere along the path.",
+    "objective": "Identify each Layer 3 device traversed on the way to 198.51.100.20.",
+    "explanation": "This command reveals successive hops toward the destination and helps localize where delay or failure begins.",
+    "answerCommand": "traceroute 198.51.100.20"
+  },
+  {
+    "id": 132,
+    "commandId": "CMD007",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A destination is unreachable, but the local default gateway responds normally.",
+    "objective": "Find the last responding hop before traffic stops progressing toward 10.80.0.10.",
+    "explanation": "The hop-by-hop path can show where forwarding ceases.",
+    "answerCommand": "traceroute 10.80.0.10"
+  },
+  {
+    "id": 133,
+    "commandId": "CMD007",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Application",
+    "scenario": "Traffic is suspected of taking an unexpected service-provider path.",
+    "objective": "List the sequence of routers used to reach 203.0.113.50.",
+    "explanation": "A hop-by-hop trace exposes the Layer 3 path used toward the destination.",
+    "answerCommand": "traceroute 203.0.113.50"
+  },
+  {
+    "id": 134,
+    "commandId": "CMD007",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Users in two offices report different performance when reaching the same server.",
+    "objective": "From the affected router, map the intervening hops to 172.20.50.25 for comparison with the working site.",
+    "explanation": "Comparing hop sequences can reveal divergent routing paths.",
+    "answerCommand": "traceroute 172.20.50.25"
+  },
+  {
+    "id": 135,
+    "commandId": "CMD007",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Basic reachability succeeds, but you suspect packets are traversing more routers than expected.",
+    "objective": "Count and identify the hops used to reach 10.99.99.99.",
+    "explanation": "The output identifies each responding hop and makes an unexpectedly long path visible.",
+    "answerCommand": "traceroute 10.99.99.99"
+  },
+  {
+    "id": 136,
+    "commandId": "CMD008",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Two routers connected on the same Ethernet segment are not exchanging routes.",
+    "objective": "Check whether they have formed an adjacency and identify the current relationship state.",
+    "explanation": "The neighbor table shows adjacent router IDs, states, dead timers, and local interfaces.",
+    "answerCommand": "show ip ospf neighbor"
+  },
+  {
+    "id": 137,
+    "commandId": "CMD008",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Verification",
+    "scenario": "A new OSPF-enabled link was added between R1 and R2.",
+    "objective": "Confirm that the routers have reached the expected fully adjacent state.",
+    "explanation": "A FULL state confirms completion of the adjacency process on a normal point-to-point relationship.",
+    "answerCommand": "show ip ospf neighbor"
+  },
+  {
+    "id": 138,
+    "commandId": "CMD008",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A route disappeared shortly after a WAN link began flapping.",
+    "objective": "Determine whether the peer on that link is still recognized and whether its dead timer is counting down normally.",
+    "explanation": "The neighbor table provides adjacency status and dead-timer information.",
+    "answerCommand": "show ip ospf neighbor"
+  },
+  {
+    "id": 139,
+    "commandId": "CMD008",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "One router on a multiaccess network is stuck partway through adjacency formation.",
+    "objective": "Identify the peer's current state and the interface on which the relationship is failing.",
+    "explanation": "Neighbor-state output helps distinguish INIT, 2-WAY, EXSTART, EXCHANGE, LOADING, and FULL conditions.",
+    "answerCommand": "show ip ospf neighbor"
+  },
+  {
+    "id": 140,
+    "commandId": "CMD008",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Application",
+    "scenario": "You know the adjacent router should be using identifier 2.2.2.2.",
+    "objective": "Verify that the local router currently recognizes that peer.",
+    "explanation": "The neighbor table lists each adjacent router by its OSPF router ID.",
+    "answerCommand": "show ip ospf neighbor"
+  },
+  {
+    "id": 141,
+    "commandId": "CMD009",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Verification",
+    "scenario": "You need to confirm which identifier the local router selected for its OSPF process.",
+    "objective": "Inspect the local process-level information rather than information about adjacent peers.",
+    "explanation": "The process summary displays the local OSPF router ID and process details.",
+    "answerCommand": "show ip ospf"
+  },
+  {
+    "id": 142,
+    "commandId": "CMD009",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Verification",
+    "scenario": "A router participates in multiple OSPF areas, and the documented design may not match the device.",
+    "objective": "Review the areas associated with the local routing process.",
+    "explanation": "The process output summarizes configured areas and related statistics.",
+    "answerCommand": "show ip ospf"
+  },
+  {
+    "id": 143,
+    "commandId": "CMD009",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A route calculation appears to be occurring more frequently than expected.",
+    "objective": "Inspect process timers and SPF execution information on the local router.",
+    "explanation": "The detailed process summary includes SPF timing and execution data.",
+    "answerCommand": "show ip ospf"
+  },
+  {
+    "id": 144,
+    "commandId": "CMD009",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "An engineer suspects the local process is not originating the expected external information.",
+    "objective": "Review the local routing process's operating parameters and redistribution-related status.",
+    "explanation": "Process-level output provides details not found in the neighbor table.",
+    "answerCommand": "show ip ospf"
+  },
+  {
+    "id": 145,
+    "commandId": "CMD009",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Application",
+    "scenario": "You must document the process ID, local identifier, and area participation for a router.",
+    "objective": "Collect those local OSPF process details in a single display.",
+    "explanation": "This command summarizes the local OSPF process and its areas.",
+    "answerCommand": "show ip ospf"
+  },
+  {
+    "id": 146,
+    "commandId": "CMD010",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Configuration",
+    "scenario": "A router must use 1.1.1.1 as its stable OSPF identifier, regardless of interface-address changes.",
+    "objective": "Apply the required value within routing-process configuration mode.",
+    "explanation": "A manually configured router ID provides a predictable identifier for the OSPF process.",
+    "answerCommand": "router-id 1.1.1.1"
+  },
+  {
+    "id": 147,
+    "commandId": "CMD010",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Configuration",
+    "scenario": "The design document requires the headquarters router to be recognized as 10.255.255.1 by OSPF peers.",
+    "objective": "Configure that exact process identifier.",
+    "explanation": "The router-id command manually defines the identifier advertised by the OSPF process.",
+    "answerCommand": "router-id 10.255.255.1"
+  },
+  {
+    "id": 148,
+    "commandId": "CMD010",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A replacement router selected an unexpected identifier from one of its interfaces, causing monitoring confusion.",
+    "objective": "Set the process to use 3.3.3.3 consistently.",
+    "explanation": "A manual router ID prevents automatic selection from changing when interface addresses change.",
+    "answerCommand": "router-id 3.3.3.3"
+  },
+  {
+    "id": 149,
+    "commandId": "CMD010",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Configuration",
+    "scenario": "A lab requires R4 to appear in the OSPF topology database as 4.4.4.4.",
+    "objective": "Enter the process-level setting that establishes this identity.",
+    "explanation": "The configured router ID becomes the device's OSPF identity after the process uses the new value.",
+    "answerCommand": "router-id 4.4.4.4"
+  },
+  {
+    "id": 150,
+    "commandId": "CMD010",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "Two routers accidentally selected the same OSPF identifier.",
+    "objective": "Correct R2 so it uses 2.2.2.2 instead.",
+    "explanation": "Each OSPF router must use a unique router ID; this command assigns the required value.",
+    "answerCommand": "router-id 2.2.2.2"
+  },
+  {
+    "id": 151,
+    "commandId": "CMD011",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "The primary WAN link should be preferred over a slower backup link, but both currently have equal OSPF metrics.",
+    "objective": "Assign a metric of 10 to the primary interface.",
+    "explanation": "A manually assigned interface cost directly influences OSPF path selection.",
+    "answerCommand": "ip ospf cost 10"
+  },
+  {
+    "id": 152,
+    "commandId": "CMD011",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "Traffic should use an alternate path unless the preferred link fails.",
+    "objective": "Make the backup interface less attractive by assigning it a metric of 200.",
+    "explanation": "A higher OSPF cost makes a path less preferred when lower-cost alternatives exist.",
+    "answerCommand": "ip ospf cost 200"
+  },
+  {
+    "id": 153,
+    "commandId": "CMD011",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "OSPF is selecting the wrong exit interface because reference-bandwidth calculations produce equal values.",
+    "objective": "Override the affected interface with a metric of 25.",
+    "explanation": "An explicit interface cost overrides the automatically calculated value.",
+    "answerCommand": "ip ospf cost 25"
+  },
+  {
+    "id": 154,
+    "commandId": "CMD011",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "A network-design exercise requires the link from R1 to R3 to contribute 50 to the total OSPF path metric.",
+    "objective": "Apply the required value on that interface.",
+    "explanation": "The interface-level cost contributes directly to the cumulative OSPF metric.",
+    "answerCommand": "ip ospf cost 50"
+  },
+  {
+    "id": 155,
+    "commandId": "CMD011",
+    "difficulty": "Advanced",
+    "cognitiveLevel": "Configuration",
+    "scenario": "During a maintenance event, traffic must temporarily avoid one OSPF-enabled link without shutting the interface down.",
+    "objective": "Raise its metric to 65535 so alternate paths are preferred.",
+    "explanation": "A very high valid interface cost makes the link unattractive while preserving the adjacency.",
+    "answerCommand": "ip ospf cost 65535"
+  },
+  {
+    "id": 156,
+    "commandId": "CMD012",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A workstation was connected to the correct switch but cannot communicate with other devices in its department.",
+    "objective": "Check which access ports are assigned to each VLAN.",
+    "explanation": "The VLAN summary lists VLAN identifiers, names, status, and associated access ports.",
+    "answerCommand": "show vlan brief"
+  },
+  {
+    "id": 157,
+    "commandId": "CMD012",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "VLAN 30 was created for the voice team.",
+    "objective": "Confirm that it exists and is active on the switch.",
+    "explanation": "The concise VLAN display shows whether the VLAN is present and active.",
+    "answerCommand": "show vlan brief"
+  },
+  {
+    "id": 158,
+    "commandId": "CMD012",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "A technician moved a user from FastEthernet0/10 to FastEthernet0/18.",
+    "objective": "Verify that the new port belongs to the same access VLAN as the old port.",
+    "explanation": "The VLAN-to-port listing makes access-port assignments easy to compare.",
+    "answerCommand": "show vlan brief"
+  },
+  {
+    "id": 159,
+    "commandId": "CMD012",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Users connected to several ports were placed in the wrong broadcast domain after a change.",
+    "objective": "Identify the current access-port membership for the affected VLANs.",
+    "explanation": "This command shows the access ports assigned under each VLAN.",
+    "answerCommand": "show vlan brief"
+  },
+  {
+    "id": 160,
+    "commandId": "CMD012",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "You are auditing unused VLANs before cleanup.",
+    "objective": "List the VLANs configured locally and the access ports presently associated with them.",
+    "explanation": "The brief VLAN summary provides both configured VLANs and port membership.",
+    "answerCommand": "show vlan brief"
+  },
+  {
+    "id": 161,
+    "commandId": "CMD013",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Hosts in VLAN 40 communicate within each switch but not across the inter-switch link.",
+    "objective": "Check whether that VLAN is permitted and forwarding across the link between switches.",
+    "explanation": "Trunk status output shows operational trunk ports, encapsulation, native VLAN, and allowed/forwarding VLANs.",
+    "answerCommand": "show interfaces trunk"
+  },
+  {
+    "id": 162,
+    "commandId": "CMD013",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Verification",
+    "scenario": "GigabitEthernet0/1 was intended to carry multiple VLANs to another switch.",
+    "objective": "Confirm that the port is actually operating as a trunk.",
+    "explanation": "The trunk summary lists interfaces currently operating in trunking mode.",
+    "answerCommand": "show interfaces trunk"
+  },
+  {
+    "id": 163,
+    "commandId": "CMD013",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Native-VLAN mismatch messages appear in the log.",
+    "objective": "Inspect the native VLAN currently used on each trunk interface.",
+    "explanation": "The trunk display reports the native VLAN for operational trunk ports.",
+    "answerCommand": "show interfaces trunk"
+  },
+  {
+    "id": 164,
+    "commandId": "CMD013",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "VLAN 100 was added to the network, but traffic for it does not cross one switch.",
+    "objective": "Determine whether that VLAN is allowed and active on the relevant trunk.",
+    "explanation": "The output separates allowed VLANs from those active and forwarding on each trunk.",
+    "answerCommand": "show interfaces trunk"
+  },
+  {
+    "id": 165,
+    "commandId": "CMD013",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Application",
+    "scenario": "An audit requires a list of every operational trunk and the VLANs carried by each one.",
+    "objective": "Collect that information in a single display.",
+    "explanation": "This command summarizes trunking interfaces and their VLAN forwarding scope.",
+    "answerCommand": "show interfaces trunk"
+  },
+  {
+    "id": 166,
+    "commandId": "CMD014",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "Two switches should negotiate a trunk, and this local port must actively initiate the negotiation.",
+    "objective": "Configure the local port to send negotiation requests and attempt to become a trunk.",
+    "explanation": "Dynamic desirable actively attempts to form a trunk with a compatible neighbor.",
+    "answerCommand": "switchport mode dynamic desirable"
+  },
+  {
+    "id": 167,
+    "commandId": "CMD014",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "The neighboring switchport is set to passively wait for trunk negotiation.",
+    "objective": "Configure this side so the two ports can successfully negotiate a trunk.",
+    "explanation": "A desirable port actively negotiates and can form a trunk with a neighbor in auto mode.",
+    "answerCommand": "switchport mode dynamic desirable"
+  },
+  {
+    "id": 168,
+    "commandId": "CMD014",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Two ports both waiting for the other side to initiate trunking remain as access links.",
+    "objective": "Change the local side so it actively starts negotiation.",
+    "explanation": "Changing one side to dynamic desirable allows a trunk to form with a dynamic-auto neighbor.",
+    "answerCommand": "switchport mode dynamic desirable"
+  },
+  {
+    "id": 169,
+    "commandId": "CMD014",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "A lab requires GigabitEthernet0/2 to negotiate rather than being statically forced as a trunk.",
+    "objective": "Select the dynamic behavior that actively proposes trunk operation.",
+    "explanation": "Dynamic desirable is the active DTP negotiation mode.",
+    "answerCommand": "switchport mode dynamic desirable"
+  },
+  {
+    "id": 170,
+    "commandId": "CMD014",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Application",
+    "scenario": "The remote switch is managed by another team and is known to accept trunk negotiation but not initiate it.",
+    "objective": "Configure the local link to initiate the trunking exchange.",
+    "explanation": "An actively negotiating local port is required when the peer waits passively.",
+    "answerCommand": "switchport mode dynamic desirable"
+  },
+  {
+    "id": 171,
+    "commandId": "CMD015",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "A switchport should become a trunk only when the neighboring device actively requests trunking.",
+    "objective": "Configure the local port to wait passively for that negotiation.",
+    "explanation": "Dynamic auto listens for DTP negotiation but does not initiate trunk formation.",
+    "answerCommand": "switchport mode dynamic auto"
+  },
+  {
+    "id": 172,
+    "commandId": "CMD015",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "The design allows the upstream switch to decide whether the link becomes a trunk.",
+    "objective": "Place the downstream port in the passive negotiation state.",
+    "explanation": "Dynamic auto permits trunking when the neighbor is configured to initiate it.",
+    "answerCommand": "switchport mode dynamic auto"
+  },
+  {
+    "id": 173,
+    "commandId": "CMD015",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A port must not proactively request trunk operation, but it should accept a compatible request from the neighbor.",
+    "objective": "Apply the passive dynamic mode.",
+    "explanation": "Dynamic auto waits for the peer to initiate trunk negotiation.",
+    "answerCommand": "switchport mode dynamic auto"
+  },
+  {
+    "id": 174,
+    "commandId": "CMD015",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Application",
+    "scenario": "A training exercise requires one side of a link to be desirable and the other side to be passive.",
+    "objective": "Configure the passive side.",
+    "explanation": "The passive DTP state is dynamic auto.",
+    "answerCommand": "switchport mode dynamic auto"
+  },
+  {
+    "id": 175,
+    "commandId": "CMD015",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "The local switch should defer trunk-formation decisions to a centrally managed distribution switch.",
+    "objective": "Configure the local port to respond to, but not originate, negotiation.",
+    "explanation": "Dynamic auto responds to an active DTP neighbor while remaining passive itself.",
+    "answerCommand": "switchport mode dynamic auto"
+  },
+  {
+    "id": 176,
+    "commandId": "CMD016",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Configuration",
+    "scenario": "A user workstation is connected to FastEthernet0/12 and the link must never negotiate trunking.",
+    "objective": "Force the port to operate as a static access connection.",
+    "explanation": "Static access mode prevents the port from becoming a trunk through negotiation.",
+    "answerCommand": "switchport mode access"
+  },
+  {
+    "id": 177,
+    "commandId": "CMD016",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Configuration",
+    "scenario": "An IP phone and attached PC connect to a user-facing switchport.",
+    "objective": "Place the port in the fixed Layer 2 mode used for endpoint connections.",
+    "explanation": "User-facing ports should be explicitly configured as access ports.",
+    "answerCommand": "switchport mode access"
+  },
+  {
+    "id": 178,
+    "commandId": "CMD016",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A desktop-facing port unexpectedly attempted to negotiate a trunk after a switch replacement.",
+    "objective": "Prevent future negotiation by fixing the port's operational mode.",
+    "explanation": "Forcing access mode removes dynamic trunk negotiation from the port.",
+    "answerCommand": "switchport mode access"
+  },
+  {
+    "id": 179,
+    "commandId": "CMD016",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Configuration",
+    "scenario": "FastEthernet0/20 connects to a printer and should carry traffic for only one access VLAN.",
+    "objective": "Configure the port's basic operational mode appropriately.",
+    "explanation": "A printer-facing switchport should be statically configured as an access port.",
+    "answerCommand": "switchport mode access"
+  },
+  {
+    "id": 180,
+    "commandId": "CMD016",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "A security standard requires all unused or endpoint-facing ports to be explicitly non-trunking.",
+    "objective": "Apply the required fixed mode to GigabitEthernet0/10.",
+    "explanation": "Static access mode ensures the interface does not dynamically become a trunk.",
+    "answerCommand": "switchport mode access"
+  },
+  {
+    "id": 181,
+    "commandId": "CMD017",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Configuration",
+    "scenario": "A finance workstation connected to FastEthernet0/8 must join VLAN 20.",
+    "objective": "Assign that access port to the required VLAN.",
+    "explanation": "The access-VLAN command places untagged traffic from the port into VLAN 20.",
+    "answerCommand": "switchport access vlan 20"
+  },
+  {
+    "id": 182,
+    "commandId": "CMD017",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Configuration",
+    "scenario": "A printer on GigabitEthernet0/6 was moved to the engineering department, which uses VLAN 30.",
+    "objective": "Update the port's VLAN membership.",
+    "explanation": "Changing the access VLAN associates the endpoint port with VLAN 30.",
+    "answerCommand": "switchport access vlan 30"
+  },
+  {
+    "id": 183,
+    "commandId": "CMD017",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A user can reach devices in the wrong department but not the intended local servers.",
+    "objective": "Correct FastEthernet0/15 so its untagged frames belong to VLAN 40.",
+    "explanation": "The access-VLAN setting determines the VLAN assigned to untagged traffic on an access port.",
+    "answerCommand": "switchport access vlan 40"
+  },
+  {
+    "id": 184,
+    "commandId": "CMD017",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Configuration",
+    "scenario": "A new classroom uses VLAN 100, and its first endpoint is connected to GigabitEthernet0/3.",
+    "objective": "Apply the required VLAN membership to that port.",
+    "explanation": "This command assigns the access port to VLAN 100.",
+    "answerCommand": "switchport access vlan 100"
+  },
+  {
+    "id": 185,
+    "commandId": "CMD017",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "An audit found that FastEthernet0/24 remains in the default VLAN even though it supports the guest network.",
+    "objective": "Move the port into VLAN 50.",
+    "explanation": "The access-VLAN command changes the port's untagged VLAN assignment.",
+    "answerCommand": "switchport access vlan 50"
+  },
+  {
+    "id": 186,
+    "commandId": "CMD018",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "One redundant switch link is not forwarding user traffic.",
+    "objective": "Identify the port's spanning-tree role and state for the affected VLAN.",
+    "explanation": "STP output shows root, designated, alternate, and other port roles together with forwarding state.",
+    "answerCommand": "show spanning-tree vlan 10"
+  },
+  {
+    "id": 187,
+    "commandId": "CMD018",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Verification",
+    "scenario": "The distribution switch is expected to be the root bridge for VLAN 20.",
+    "objective": "Confirm which switch currently holds that role and review the local root-path information.",
+    "explanation": "The STP display identifies the root bridge and the local path toward it.",
+    "answerCommand": "show spanning-tree vlan 20"
+  },
+  {
+    "id": 188,
+    "commandId": "CMD018",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Traffic is following an unexpected Layer 2 path after a topology change.",
+    "objective": "Review port roles, path costs, and the selected root port for VLAN 30.",
+    "explanation": "STP information explains why a particular forwarding topology was selected.",
+    "answerCommand": "show spanning-tree vlan 30"
+  },
+  {
+    "id": 189,
+    "commandId": "CMD018",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Application",
+    "scenario": "A network audit requires the bridge ID and root ID used for VLAN 1.",
+    "objective": "Display the current spanning-tree topology for that VLAN.",
+    "explanation": "The output includes local bridge ID, root ID, timers, and port states.",
+    "answerCommand": "show spanning-tree vlan 1"
+  },
+  {
+    "id": 190,
+    "commandId": "CMD018",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A redundant link unexpectedly transitioned into forwarding state.",
+    "objective": "Inspect the Layer 2 control-plane decision for VLAN 100 before making changes.",
+    "explanation": "The STP display reveals the current role and state of each participating port.",
+    "answerCommand": "show spanning-tree vlan 100"
+  },
+  {
+    "id": 191,
+    "commandId": "CMD019",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "The distribution switch should become the root bridge for VLAN 10 by using a lower bridge priority than the current root.",
+    "objective": "Set its priority to 24576 for that VLAN.",
+    "explanation": "Lowering the bridge priority increases the likelihood that the switch will be elected root.",
+    "answerCommand": "spanning-tree vlan 10 priority 24576"
+  },
+  {
+    "id": 192,
+    "commandId": "CMD019",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "A secondary distribution switch should be less preferred than the primary but more preferred than access switches for VLAN 20.",
+    "objective": "Assign it a bridge priority of 28672.",
+    "explanation": "The configured priority influences root-bridge election for the specified VLAN.",
+    "answerCommand": "spanning-tree vlan 20 priority 28672"
+  },
+  {
+    "id": 193,
+    "commandId": "CMD019",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "An access switch became root for VLAN 30 after a reboot.",
+    "objective": "Configure the intended distribution switch with priority 4096.",
+    "explanation": "A substantially lower valid priority makes the distribution switch the preferred root candidate.",
+    "answerCommand": "spanning-tree vlan 30 priority 4096"
+  },
+  {
+    "id": 194,
+    "commandId": "CMD019",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Configuration",
+    "scenario": "The campus design requires different root bridges per VLAN. This switch must be preferred for VLAN 100.",
+    "objective": "Set its bridge priority for that VLAN to 8192.",
+    "explanation": "Per-VLAN bridge priority allows different switches to become root for different VLANs.",
+    "answerCommand": "spanning-tree vlan 100 priority 8192"
+  },
+  {
+    "id": 195,
+    "commandId": "CMD019",
+    "difficulty": "Advanced",
+    "cognitiveLevel": "Configuration",
+    "scenario": "Traffic engineering requires this switch to be a less-preferred root candidate for VLAN 200 while remaining eligible as a backup.",
+    "objective": "Set its bridge priority to 32768 for that VLAN.",
+    "explanation": "The per-VLAN priority controls this switch's position in the root-election process.",
+    "answerCommand": "spanning-tree vlan 200 priority 32768"
+  },
+  {
+    "id": 196,
+    "commandId": "CMD020",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "Four physical links should operate as one logical connection, but traffic uses only a single link.",
+    "objective": "Check whether all member ports are successfully bundled into the port-channel.",
+    "explanation": "The EtherChannel summary uses flags to show bundle status, protocol, and member-port state.",
+    "answerCommand": "show etherchannel summary"
+  },
+  {
+    "id": 197,
+    "commandId": "CMD020",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Verification",
+    "scenario": "Port-channel 1 was configured using LACP.",
+    "objective": "Confirm the negotiation protocol and identify the interfaces participating in the group.",
+    "explanation": "The summary lists each channel group, protocol, logical interface, and member ports.",
+    "answerCommand": "show etherchannel summary"
+  },
+  {
+    "id": 198,
+    "commandId": "CMD020",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "One member link has incompatible settings and may have been suspended.",
+    "objective": "Identify which physical port is not actively participating in the bundle.",
+    "explanation": "Member-port flags reveal bundled, standalone, suspended, or other conditions.",
+    "answerCommand": "show etherchannel summary"
+  },
+  {
+    "id": 199,
+    "commandId": "CMD020",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Application",
+    "scenario": "An audit requires a concise inventory of all port-channels on the switch.",
+    "objective": "List each logical bundle, its negotiation method, and its member interfaces.",
+    "explanation": "The summary provides a compact view of all EtherChannel groups.",
+    "answerCommand": "show etherchannel summary"
+  },
+  {
+    "id": 200,
+    "commandId": "CMD020",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A newly added link did not increase the available bandwidth of an existing bundle.",
+    "objective": "Verify whether the new interface joined the correct channel group.",
+    "explanation": "The member list and status flags show whether the interface is actually bundled.",
+    "answerCommand": "show etherchannel summary"
+  },
+  {
+    "id": 201,
+    "commandId": "CMD021",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "You are connected to an unfamiliar Cisco switch and need a quick map of directly attached Cisco devices.",
+    "objective": "List each discovered device, the local connection, the remote port, and the device type.",
+    "explanation": "The concise CDP table supplies neighboring device IDs, local interfaces, capabilities, platforms, and remote ports.",
+    "answerCommand": "show cdp neighbors"
+  },
+  {
+    "id": 202,
+    "commandId": "CMD021",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A cable is believed to connect GigabitEthernet0/1 to the wrong Cisco switch.",
+    "objective": "Identify the neighboring device and remote interface connected to that local port.",
+    "explanation": "The concise neighbor table maps local interfaces to neighboring device IDs and remote ports.",
+    "answerCommand": "show cdp neighbors"
+  },
+  {
+    "id": 203,
+    "commandId": "CMD021",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "A new Cisco access point was connected to the switch.",
+    "objective": "Confirm that the switch detects it as a directly connected Cisco device.",
+    "explanation": "CDP discovery provides a quick confirmation of directly attached Cisco equipment.",
+    "answerCommand": "show cdp neighbors"
+  },
+  {
+    "id": 204,
+    "commandId": "CMD021",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Application",
+    "scenario": "Documentation for a wiring closet is missing.",
+    "objective": "Build a basic list of directly connected Cisco devices and the ports linking them.",
+    "explanation": "The concise neighbor display is well suited for reconstructing local physical connectivity.",
+    "answerCommand": "show cdp neighbors"
+  },
+  {
+    "id": 205,
+    "commandId": "CMD021",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A router interface is up, but the expected Cisco peer may not be connected.",
+    "objective": "Check whether any Cisco device is being discovered on that link.",
+    "explanation": "The neighbor table shows whether CDP advertisements are being received from a directly attached device.",
+    "answerCommand": "show cdp neighbors"
+  },
+  {
+    "id": 206,
+    "commandId": "CMD022",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "You can identify the neighboring Cisco switch, but you also need its management address for remote access.",
+    "objective": "Display all learned information for directly connected Cisco devices.",
+    "explanation": "The detailed CDP output includes management addresses in addition to platform, software, and port information.",
+    "answerCommand": "show cdp neighbors detail"
+  },
+  {
+    "id": 207,
+    "commandId": "CMD022",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Application",
+    "scenario": "An inventory audit requires the software version and platform model of each directly attached Cisco device.",
+    "objective": "Collect the expanded discovery information from the local device.",
+    "explanation": "Detailed CDP information includes platform and software-version data.",
+    "answerCommand": "show cdp neighbors detail"
+  },
+  {
+    "id": 208,
+    "commandId": "CMD022",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "A neighboring Cisco device advertises an unexpected management address.",
+    "objective": "Inspect the complete advertisement received from that peer.",
+    "explanation": "The detailed neighbor output exposes the management address and other advertised attributes.",
+    "answerCommand": "show cdp neighbors detail"
+  },
+  {
+    "id": 209,
+    "commandId": "CMD022",
+    "difficulty": "Developing",
+    "cognitiveLevel": "Verification",
+    "scenario": "You need to confirm the native VLAN reported by a directly connected Cisco switch.",
+    "objective": "Review the expanded information learned from that neighbor.",
+    "explanation": "Detailed CDP output can include native-VLAN information advertised by the peer.",
+    "answerCommand": "show cdp neighbors detail"
+  },
+  {
+    "id": 210,
+    "commandId": "CMD022",
+    "difficulty": "Intermediate",
+    "cognitiveLevel": "Application",
+    "scenario": "A remote engineer needs the exact IOS software string of an adjacent Cisco router before planning an upgrade.",
+    "objective": "Retrieve the full discovery record for the neighboring device.",
+    "explanation": "The detailed display includes the neighbor's software version text.",
+    "answerCommand": "show cdp neighbors detail"
+  },
+  {
+    "id": 211,
+    "commandId": "CMD023",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Configuration",
+    "scenario": "You completed several configuration changes and need them to survive a power loss.",
+    "objective": "Save the active settings into the file used during the next boot.",
+    "explanation": "Copying the running configuration to startup configuration preserves the changes in NVRAM.",
+    "answerCommand": "copy running-config startup-config"
+  },
+  {
+    "id": 212,
+    "commandId": "CMD023",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "A router will be reloaded during tonight's maintenance window.",
+    "objective": "Ensure today's active changes are restored when the device starts again.",
+    "explanation": "The startup configuration is loaded during boot, so the current running configuration must be copied to it.",
+    "answerCommand": "copy running-config startup-config"
+  },
+  {
+    "id": 213,
+    "commandId": "CMD023",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Troubleshooting",
+    "scenario": "After a previous reboot, the router returned to an older configuration.",
+    "objective": "Prevent the same problem after making the current corrections.",
+    "explanation": "Saving the active configuration updates the startup configuration used on the next boot.",
+    "answerCommand": "copy running-config startup-config"
+  },
+  {
+    "id": 214,
+    "commandId": "CMD023",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Verification",
+    "scenario": "You have finished configuring interfaces, routing, and management access.",
+    "objective": "Commit the active configuration to nonvolatile storage before leaving the site.",
+    "explanation": "This command preserves the complete running configuration for future reloads.",
+    "answerCommand": "copy running-config startup-config"
+  },
+  {
+    "id": 215,
+    "commandId": "CMD023",
+    "difficulty": "Foundational",
+    "cognitiveLevel": "Application",
+    "scenario": "A lab requires students to verify that their work remains present after a simulated power cycle.",
+    "objective": "Perform the required save operation first.",
+    "explanation": "Without copying the running configuration to startup configuration, unsaved changes are lost during a reload.",
+    "answerCommand": "copy running-config startup-config"
+  }
+]
