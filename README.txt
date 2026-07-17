@@ -31,3 +31,5 @@ CURRENT CONTENT
 115 questions
 5 questions per command
 4 progressive difficulty stages
+
+Updated Deployment Trigger
